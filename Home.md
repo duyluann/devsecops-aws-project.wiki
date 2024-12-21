@@ -1,1 +1,1 @@
-Welcome to the devsecops-aws-project wiki!
+Welcome to the DevSecOps on AWS Project's wiki!
